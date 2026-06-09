@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java Script Practice </title>
+</head>
+<body>
+    <h1>Hello World</h1>
+
+    <script>
+    //     const age= 6;
+    //     const isholiday=1;
+    // if (isholiday && (age <=6 || age >=65))
+    // {
+    //     console.log('Discount');
+    // }
+    // else
+    // {
+    //     console.log('NoDiscount');
+    // }
+
+    
+
+    // function greet(name){
+    //     if(!name){
+    //         console.log('Hi,there!');
+    //         return;
+    //     }
+    //     console.log(`Hello,${name}!`);
+    // }
+    //   // greet();
+    // // greet();
+    // function greet(name = 'There'){
+    //     console.log(`Hello,${name}!`);
+    // }
+  
+    // greet();
+    // greet('Zaryab');
+
+    function converttofahrenheit(celcius){
+        let fahrenheit=(celcius*9/5)+32;
+        return fahrenheit;
+        // console.log(fahrenheit);
+    }
+
+    // converttofahrenheit(25);
+
+
+function convertocelcius(fahrenheit){
+    let celsius=(fahrenheit-32)*5/9;
+    return celsius;
+    // console.log(celsius);
+}
+// convertocelcius(86);
+
+function convertTemperature(degree , unit){
+    if(unit=== 'C'){
+        let result=converttofahrenheit(degree);
+        console.log(`${result},F`);
+    }
+    else if(unit==='F')
+    {
+        let result=convertocelcius(degree);
+        console.log(result,'C');
+    }
+}
+convertTemperature(25,'C');
+convertTemperature(86,'F');
+    </script> 
+</body>
+</html>

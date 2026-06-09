@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Functions</title>
+</head>
+<body>
+
+    <button class="start-btn" style="font-size: 20px;
+        border: 1px solid black;
+        background-color: lightblue;
+        padding:10px;
+        margin: 20px;
+
+    " onclick="finished();">Start</button>
+    <div> <button class="start-btn" style="font-size: 20px;
+        border: 1px solid black;
+        background-color: lightblue;
+        padding:10px;
+        margin: 20px;
+
+    " onclick="addcart();">Add To Cart</button>
+    <p class="show-cart" style="font-size: 18px;
+    margin-left: 20px;
+
+    ">
+    <button style="font-size: 20px;
+        border: 1px solid black;
+        background-color: lightblue;
+        padding:10px;
+        margin: 20px;" onclick="add();
+        changeTitle();">
+        Add
+    </button>
+    <button style="font-size: 20px;
+        border: 1px solid black;
+        background-color: lightblue;
+        padding:10px;
+        margin: 20px;" onclick="subtract(); changeTitle();">
+        Remove
+    </button>
+    </p></div>
+    <button class="btn">hello</button>
+   
+    
+    <script>
+
+        // // 12h
+        // let variable= 0;
+        // function add(){
+        //     variable++;
+        // }
+        // function subtract(){
+        //     if(variable>0){
+        // variable--;
+        //     }
+        // }
+        // function changeTitle(){
+        //     if(variable=='0'){
+        //         document.title='Apps';
+        //     }
+        //     else{
+        //         document.title='('+ variable+') New Messages';
+        //     }
+        // }
+        // changeTitle();
+
+            // 12g
+        // setInterval(function(){
+        //     if(document.title=='Advanced Functions'){
+        //         document.title='(2) New messages';
+        //     }else{
+        //         document.title='Advanced Functions';
+        //     }
+            
+        // },1000);
+
+        // function finished(){
+        //     document.querySelector('.start-btn').innerHTML='Loading...'
+        //     setTimeout(function(){
+        //         document.querySelector('.start-btn').innerHTML='Finished!';
+        //     }, 1000);
+        // }
+        let timeoutid;
+        // function addcart(){
+            // 12f
+            // document.querySelector('.show-cart').innerHTML='Added';
+            // clearTimeout(timeoutid);
+            //  timeoutid = setTimeout(function() {
+            //     document.querySelector('.show-cart').innerHTML=' ';
+            // }, 2000);
+             
+
+            // 12e
+        //     document.querySelector('.show-cart').innerHTML='Added';
+        //     setTimeout(function() {
+        //         document.querySelector('.show-cart').innerHTML=' ';
+        //     }, 2000);
+        // }
+
+        // setTimeout(function() {
+        //     console.log('Time out');
+        // },3000);
+
+        // setInterval(function() {
+        //     console.log('interval');
+        // }, 2000);
+
+        // [
+        //     'zaryab',
+        //     'Nadir',
+        //     'Dar'
+        // ].forEach(function(value,index){
+        //     console.log(index);
+        //     console.log(value+' wellcom');
+        // });
+
+
+        // let add=function(){
+        //     console.log(2+3);
+        // }
+        // // add();
+        // // add();
+
+        
+        
+        // function runtwice(fun){
+        // fun();
+        // fun();
+        // }
+        // runtwice(function(){
+        //     console.log('12b');
+        // });
+
+        // runtwice(add);
+
+
+
+        // eventlistener
+        document.querySelector('.btn').addEventListener('click',()=>{
+            console.log('Hello World');
+        });
+
+        document.querySelector('.btn').addEventListener('keydown',(event)=>{
+            if(event.key=="m"){
+                console.log('Hello World');
+            }
+        });
+
+        
+
+    </script>
+</body>
+</html> 

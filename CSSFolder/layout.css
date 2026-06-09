@@ -1,0 +1,50 @@
+p{
+    width: 200px;
+    margin: 0;
+    padding: 0;
+}
+.main{
+    margin: 25px;
+}
+.logo{
+    display:inline-block;
+    width: 50px;
+    vertical-align: top;
+}
+img{
+    width: 100%;
+    border-radius:50px;
+}
+.info {
+    display: inline-block;
+    width: 200px;
+}
+.boldfont{
+    font-weight:600 ;
+}
+.lightfont{
+    margin-top: 3px;
+    color: rgb(226, 144, 144);
+    font-size: 13px;
+}
+.lightfont,.boldfont{
+    margin-left: 10px;
+}
+.btn{
+    display: inline-block;
+    vertical-align: top;
+}
+button{
+    margin-top: 10px;
+    border: none;
+    background-color: rgb(153, 153, 235);
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 4px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+

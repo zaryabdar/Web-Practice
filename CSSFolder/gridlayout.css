@@ -1,0 +1,61 @@
+.main {
+    display: grid;
+    grid-template-columns: 200px 200px 200px;
+    column-gap: 20px;
+}
+
+p {
+    margin: 0;
+    padding: 0;
+}
+
+.profile1 {
+    box-shadow: 2px 3px 2px rgb(187, 146, 146);
+}
+
+.name{
+    margin: 4px;
+    padding: 2px;
+    font-weight: bold;
+}
+
+.profile-picture {
+    width: 200px;
+    height: 200px;
+    display: block;
+}
+
+.profile-picture img {
+    width: 100%;
+}
+
+.logo {
+    margin: 6px;
+    display: grid;
+    grid-template-columns: 30px 1fr;
+}
+
+.logo img {
+    width: 100%;
+    border-radius: 50px;
+
+}
+
+.info p {
+    margin: 6px;
+    padding: 2px;
+    align-items: center;
+}
+.btnblock{
+    margin: 4px;
+}
+
+.btn {
+    border: none;
+    border-radius: 2px;
+    color: white;
+    background-color: rgb(113, 134, 219);
+    font-size: 15px;
+    margin-left: 4px;
+    padding: 8px 18px 8px 18px;
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Java script </title>
+</head>
+<body>
+
+    <script>
+        function averege(a, b, c)
+        {
+            let sum = a+b+c;
+            console.log(sum/3);
+        }
+         
+        // averege(2,4,6);
+
+        function greaternum(arr, n){
+            for(let i=0 ;i<=arr.length;i++){
+                if(arr[i]>n){
+                    console.log(arr[i]);
+                }
+            }
+        }
+        let arr=[1,6,7,22,10,4];
+        greaternum(arr,5);
+
+        let str = "aabbbccdefmzz";
+        let ans = "";
+
+        function getunique(str){
+            for(let i= 0; i<str.length;i++){
+                let crrchar= str[i];
+                if(ans.indexOf(crrchar)==-1){
+                    ans+=crrchar;
+                }
+            }
+            console.log(ans);
+        }
+        // getunique(str);
+
+        let arr2 =["America", "UK", "Pakistan","Iran"];
+
+        function longestname(arr2){
+            let ansidx=0;;
+            for(let i= 0;i<arr2.length;i++)
+        {
+            let ansidxL=arr2[ansidx].length;
+            let curlength =arr2[i].length;
+            if(curlength>ansidxL){
+                ansidx=i;
+            }
+        }
+        console.log(arr2[ansidx])
+        }
+
+        longestname(arr2);
+
+        let string="My name is zaryab and i am a Software engineer";
+
+        function countvovels(str){
+            let count=0;
+            for(let i=0; i<str.length; i++){
+                let val=str[i];
+                
+                if(val=='a'||val=='e'||val=='i'||val=='o'||val=='u'){
+                    count++;
+                    console.log(val);
+                    
+                    }
+            }
+            console.log(count);
+        }
+
+        // countvovels(string);
+
+        let start=100;
+        let end =200;
+
+        function randomnumber(start,end){
+            let diff=end-start;
+            console.log(Math.floor(Math.random()* diff)+start);
+        }
+
+        // randomnumber(start,end);
+
+        const avg = (a, b, c)=> (a+b+c)/3;
+
+        // setTimeout(() => {
+        //     console.log("Welcome To VS Code")
+        // }, 3000);
+        
+        // console.log("Hello World")
+
+
+        const student={
+            name:"Zaryab",
+            marks:50,
+            age:21,
+            getmarks: function(){
+                console.log(this);
+                return this.marks;
+            },
+            getname: ()=>{
+                console.log(this);
+                return this.name;
+            }
+        }
+
+        let array =[2,2,2,2,2,2];
+        
+        const arrayavg=(array)=>{
+            let sum =0;
+            for(let number of array){
+                sum = sum + number;
+            }
+            return sum/array.length;
+        }
+
+        console.log(arrayavg(array));
+
+        const iseven = (n)=>{
+            if(n%2==0){
+                return true;
+            }
+            else{
+                return false;
+            }
+        }
+        console.log(iseven(8));
+        
+        const object = {
+            message : "Hello World",
+
+            logmessage() {
+                console.log(this.message);
+            }
+        };
+
+        setTimeout(object.logmessage, 1000);
+    </script>
+</body>
+</html>

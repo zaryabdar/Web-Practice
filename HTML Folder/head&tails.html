@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Head&Tail Game</title>
+  </head>
+  <body>
+    <button onclick=" playgame('Heads');
+    showchoice('Heads');
+        ">Heads</button>
+    <button onclick=" playgame('Tails');
+    showchoice('Tails');
+    ">Tails</button>
+    <p class="js-userchoice"></p>
+    <script>
+      function showchoice(value){
+        let choice = document.querySelector('.js-userchoice');
+        if(value==='Heads')
+      {
+        choice.innerText='You choose Heads';
+      }else{
+        choice.innerText='You choose Tails';
+      }
+      }
+      let score=JSON.parse(localStorage.getItem('score'))||{
+        wins:0,
+        losses:0
+      };
+      function playgame(guess) {
+        const random_number = Math.random();
+        console.log(random_number);
+        let computer_choice = random_number < 0.5 ? "Heads" : "Tails";
+        console.log(computer_choice);
+        // const guess = "Heads";
+        const result1 = computer_choice === guess ? "You win" : "You lose";
+        updatescore(result1);
+      //   alert(`${result1}
+      //  Wins : ${score.wins} Losses : ${score.losses}`);
+      }
+      function updatescore(result){
+        if(result==='You win'){
+            score.wins+=1;
+        }else{
+          score.losses+=1;
+        }
+        localStorage.setItem('score',JSON.stringify(score));
+      }
+      
+    </script>
+  </body>
+</html>
